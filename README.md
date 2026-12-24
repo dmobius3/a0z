@@ -6,6 +6,8 @@ Code and data for the paper:
 
 This repository contains the analysis pipeline, prediction tables, and figure-generation scripts needed to reproduce all numerical results in the paper.
 
+**Correction, 24 December 2026:** [CORRECTION.md](CORRECTION.md) corrects the paper's dark matter figures for lensing and its KMOS3D comparison. The prediction and its thresholds are unchanged.
+
 ---
 
 ## Overview
@@ -73,6 +75,8 @@ For paper citations and machine-readable use the **concept DOI**; it auto-resolv
 ```
 .
 ├── README.md                            This file
+├── CORRECTION.md                        Dated correction to the paper, 24 December 2026
+├── check_correction.py                  Recomputes the corrected numbers
 ├── LICENSE                              MIT
 ├── requirements.txt                     Python dependencies
 ├── data/
