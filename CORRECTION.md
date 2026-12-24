@@ -1,7 +1,7 @@
 # Correction, 24 December 2026
 
 **Paper:** B. Shatto, "Epoch-Dependent Acceleration Scale from Bounded Topology: Predictions for High-Redshift Galactic Dynamics" (2026)
-**Applies to:** the paper and code in this repository, release v1.2.0 ([10.5281/zenodo.20045115](https://doi.org/10.5281/zenodo.20045115)), and the SSRN text (abstract 6933958). Section, table and figure numbers follow the PDF in `paper/`. Figures 3.1 and 4.1 still show the posted curves.
+**Applies to:** the paper and code in this repository, release v1.2.0 ([10.5281/zenodo.20045115](https://doi.org/10.5281/zenodo.20045115)), and the SSRN text (abstract 6933958). Section, table and figure numbers follow the PDF in `paper/`.
 
 **Unchanged:** the prediction $a_0(z) = a_0(0) E(z)$, its five scalings, and every threshold in Table 5.1.
 
@@ -10,6 +10,8 @@
 1. The dark matter figures for lensing don't follow from the relation the paper cites. They also depend strongly on how much of a galaxy is gas, which the paper doesn't say.
 2. The KMOS3D comparison applied the far-out formula $V^4 = G M_b a_0$ at radii where it doesn't hold.
 3. The mock galaxies in the KMOS3D test had a wrong selection cut and wrong velocity dispersions.
+
+**Figures:** 3.1 and 4.1 still show the posted curves. Both captions call the framework's curves dashed. They are solid, and the dashed curves in Figure 3.1 are dark matter's. Figure 3.1's caption also describes several galaxy masses at 100 kpc. The figure shows one galaxy, $L^\ast$, against aperture at $z = 0$, 1 and 2. Two labels inside the figures use old numbers: "App B.1" in Figure 3.1 is Table B.4, and "Table 5" in Figure 3.2 is Table 3.5.
 
 The recalculations below were made after the data were published. They are not registered tests.
 
