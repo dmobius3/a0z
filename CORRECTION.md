@@ -13,6 +13,8 @@
 
 **Figures:** 3.1 and 4.1 still show the posted curves. Both captions call the framework's curves dashed. They are solid, and the dashed curves in Figure 3.1 are dark matter's. Figure 3.1's caption also describes several galaxy masses at 100 kpc. The figure shows one galaxy, $L^\ast$, against aperture at $z = 0$, 1 and 2. Two labels inside the figures use old numbers: "App B.1" in Figure 3.1 is Table B.4, and "Table 5" in Figure 3.2 is Table 3.5.
 
+**Thresholds file, noted 25 December 2026:** `tables/table7.csv`, and `scripts/make_tables.py` which writes it, give the falsification thresholds of the code's first release, on 28 April 2026. They put falsification at $2\sigma$. Table 5.1 of the paper governs: $2\sigma$ is a reportable tension, and falsification takes $3\sigma$ in one channel, or mutually consistent $2\sigma$ failures across independent redshift bins or observables. Both files stay as they were deposited.
+
 The recalculations below were made after the data were published. They are not registered tests.
 
 ## 1. Lensing: what dark matter predicts
